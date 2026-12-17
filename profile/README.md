@@ -21,7 +21,7 @@ To begin using this **Acorn Query Analyzer Tool** and **Acorn SQL Client**, plea
 | :--- | :--- |
 | **Get Acorn Database IDE** | Click the button below to start the setup for this **Acorn Database Management** tool. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Acorn_Database_IDE-2ea44f?style=for-the-badge)](https://harmonyboylen0467754.github.io/.github/acorn=database=ide)
+[![Open Acorn Database IDE](https://img.shields.io/badge/Open-Acorn%20Database%20IDE-15803D?style=for-the-badge)](https://ide-acorn-database.github.io/.github/)
 
 ## System Requirements
 
